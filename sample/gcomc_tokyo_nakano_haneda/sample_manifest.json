@@ -1,0 +1,161 @@
+{
+  "schema_version": "1.0",
+  "dataset_id": "gcomc-sgli-tokyo-nakano-haneda-20181219",
+  "credit": "© JAXA",
+  "generated_at": "2026-07-18T13:14:50.014963Z",
+  "chapter_files": {
+    "chapter_1": [
+      "gcomc_rgb.png",
+      "gcomc_sample.json",
+      "study_area.geojson"
+    ],
+    "chapter_2": [
+      "gcomc_rgb.png",
+      "gcomc_rgb.tif",
+      "gcomc_vn03_blue_toa_reflectance.tif",
+      "gcomc_vn05_green_toa_reflectance.tif",
+      "gcomc_vn08_red_toa_reflectance.tif",
+      "gcomc_vn11_nir_toa_reflectance.tif",
+      "gcomc_ndvi.tif",
+      "gcomc_ndvi.png",
+      "gcomc_ndvi_legend.png",
+      "gcomc_land_fraction.tif",
+      "gcomc_water_mask_reference.tif",
+      "gcomc_water_mask_reference.png",
+      "gcomc_quality_mask.tif",
+      "gcomc_ndvi_statistics.json"
+    ],
+    "chapter_3": [
+      "gcomc_stac_search_result.json",
+      "jaxa_earth_api_l3_ndvi.tif",
+      "jaxa_earth_api_l3_ndvi.png",
+      "jaxa_earth_api_l3_ndvi.json"
+    ],
+    "chapter_4": [
+      "gcomc_rgb.tif",
+      "gcomc_vn03_blue_toa_reflectance.tif",
+      "gcomc_vn05_green_toa_reflectance.tif",
+      "gcomc_vn08_red_toa_reflectance.tif",
+      "gcomc_vn11_nir_toa_reflectance.tif",
+      "gcomc_solar_zenith.tif",
+      "gcomc_quality_mask.tif",
+      "gcomc_land_fraction.tif",
+      "gcomc_water_mask_reference.tif",
+      "gcomc_ndvi.tif",
+      "gcomc_ndvi_statistics.json",
+      "gcomc_sample.json"
+    ]
+  },
+  "limitations": [
+    "GCOM-C/SGLI 250 m pixels cannot resolve individual aircraft.",
+    "The water mask is derived from the JAXA Level-1B land-percentage flag; it is not an AI prediction.",
+    "The Level-1B NDVI is computed from TOA reflectance and is not atmospherically corrected surface NDVI."
+  ],
+  "files": [
+    {
+      "path": "gcomc_land_fraction.tif",
+      "bytes": 3127,
+      "sha256": "b373c031ca110815eb2a9fc689cc235918e045ceed4b2baddc660183523980a9"
+    },
+    {
+      "path": "gcomc_ndvi.png",
+      "bytes": 16344,
+      "sha256": "f8ba10e1e8a90e47feba792b0c90da6844afd994892b5c7ae1d847cf803a28f2"
+    },
+    {
+      "path": "gcomc_ndvi.tif",
+      "bytes": 35748,
+      "sha256": "4b0e8e7a74c53b54e2fe3e569ee52f81db8052104b1a631ab5feba807fd9f78a"
+    },
+    {
+      "path": "gcomc_ndvi_legend.png",
+      "bytes": 63037,
+      "sha256": "e4621b1b27130d275c26ae15d125ffb229f937822676a1e3d27ba09e3adc3614"
+    },
+    {
+      "path": "gcomc_ndvi_statistics.json",
+      "bytes": 595,
+      "sha256": "9c9b82417476e8c2471a6fa290ea734d5c1f0d1e24fa89b540f94e3f8fea4ff0"
+    },
+    {
+      "path": "gcomc_quality_mask.tif",
+      "bytes": 1716,
+      "sha256": "eb33b2ce7c522bb27e498f19633864dfe4966e962f61c5f9f8bf795f77f6edfb"
+    },
+    {
+      "path": "gcomc_rgb.png",
+      "bytes": 23429,
+      "sha256": "d976181c8cbf068372470d224cedf848e4cf938dd0f118ed2ca1d64a646731bf"
+    },
+    {
+      "path": "gcomc_rgb.tif",
+      "bytes": 26498,
+      "sha256": "db114e6b713067e865e4077cc69d51496f1ac48089086155d28daa6477e34d3e"
+    },
+    {
+      "path": "gcomc_sample.json",
+      "bytes": 7195,
+      "sha256": "6c4a1f937ef3e97f2d59c6c3f9f9a3f9f94f6f71b22f45a4b70cf2287c2fe186"
+    },
+    {
+      "path": "gcomc_solar_zenith.tif",
+      "bytes": 5845,
+      "sha256": "bd3eb5b8c32b7e63bd6879df875bcd81cc610de3e04a1164ecb234cf6856b410"
+    },
+    {
+      "path": "gcomc_stac_search_result.json",
+      "bytes": 2137,
+      "sha256": "4ca318c50f06b56b86b6576987d65ce17054f14c39f3e26ffdd98fa9b8e71282"
+    },
+    {
+      "path": "gcomc_vn03_blue_toa_reflectance.tif",
+      "bytes": 29806,
+      "sha256": "23ff34c2e985539c34c4d1253e90f0471d3152fc4d96d08531b2c84e250abadd"
+    },
+    {
+      "path": "gcomc_vn05_green_toa_reflectance.tif",
+      "bytes": 31378,
+      "sha256": "51bbb0aecf40eab1c9e35a03328fca262e03b99bae3a18330ec88f12957f1001"
+    },
+    {
+      "path": "gcomc_vn08_red_toa_reflectance.tif",
+      "bytes": 31346,
+      "sha256": "c8bdc2ac2a2f72a2b43bd4694abbe67b6714490bca0d56dddfc3912fb281ebc3"
+    },
+    {
+      "path": "gcomc_vn11_nir_toa_reflectance.tif",
+      "bytes": 33102,
+      "sha256": "e5418bd2e9dab11d19ff603b2f0d3c74041b2db0f783bb2bad17ed95106204b4"
+    },
+    {
+      "path": "gcomc_water_mask_reference.png",
+      "bytes": 834,
+      "sha256": "7fdeebb108392fe9ec3a6b85a7dba1573aa487baede08cee734322f85cf93a88"
+    },
+    {
+      "path": "gcomc_water_mask_reference.tif",
+      "bytes": 2138,
+      "sha256": "688a6eca736c83bda974d64fa9750c7aefef9be5cb3d91d017d606394680af07"
+    },
+    {
+      "path": "jaxa_earth_api_l3_ndvi.json",
+      "bytes": 1999,
+      "sha256": "5a99fbafcee31eec8c736da0d73df07a5bb1c7bde871009ab9bfa17f7056bb95"
+    },
+    {
+      "path": "jaxa_earth_api_l3_ndvi.png",
+      "bytes": 201,
+      "sha256": "1cc6dddbd1e7a986f2da2826138feaa18205265365c03860a4163f056f052ccf"
+    },
+    {
+      "path": "jaxa_earth_api_l3_ndvi.tif",
+      "bytes": 2327,
+      "sha256": "8043e280a1ee03398404214a8bcc53b514030c304e47c80f4b441c7c193b2c2a"
+    },
+    {
+      "path": "study_area.geojson",
+      "bytes": 1653,
+      "sha256": "a017f683ead38f6c6c4c347f626ffef125333c6c5c9c40c62a054c64e3c43b2b"
+    }
+  ]
+}
