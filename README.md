@@ -6,6 +6,8 @@ Zenn Books向けのデータ・再現用プロンプト・コードを管理す�
 
 ## 書籍
 
+https://zenn.dev/syu_tan/books/chatgpt-satellite-image-intro
+
 - プロンプト: `prompts/`
 - Colabノートブック: `notebooks/`
 - Python環境構築・テスト（Windows）: `ENVIRONMENT_SETUP.md`
