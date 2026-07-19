@@ -1,0 +1,207 @@
+{
+  "schema_version": "1.0",
+  "dataset_id": "gcomc-sgli-tokyo-nakano-haneda-20181219",
+  "title_ja": "GCOM-C/SGLI 東京・中野区〜羽田空港 教材データ",
+  "provider": "Japan Aerospace Exploration Agency (JAXA)",
+  "credit": "© JAXA",
+  "satellite": "GCOM-C (SHIKISAI)",
+  "sensor": "SGLI",
+  "granule_id": "GC1SG1_201812190129005300_1BMG_VNRDQ_1001",
+  "acquired_at": "2018-12-19T01:29:00Z",
+  "source_product": "JASMES public Level-1B map-projected sample, Area 11",
+  "grid": {
+    "crs": "EPSG:4326",
+    "bbox": [
+      139.60000009768066,
+      35.51999901854775,
+      139.8200000439563,
+      35.77999900465878
+    ],
+    "requested_bbox": [
+      139.6,
+      35.52,
+      139.82,
+      35.78
+    ],
+    "width": 88,
+    "height": 104,
+    "pixel_size_degrees": [
+      0.0024999993894958116,
+      0.0024999998664522087
+    ],
+    "nominal_spatial_resolution_m": 250,
+    "transform": [
+      0.0024999993894958116,
+      0.0,
+      139.60000009768066,
+      0.0,
+      -0.0024999998664522087,
+      35.77999900465878
+    ],
+    "source_window": {
+      "column_offset": 1840,
+      "row_offset": 1688,
+      "width": 88,
+      "height": 104
+    }
+  },
+  "bands": {
+    "VN03": {
+      "band": "VN03",
+      "center_wavelength_nm": 443.0,
+      "spatial_resolution_m": 250.0,
+      "source_unit": "W/m^2/um/sr",
+      "source_scale_factor": 0.033475772,
+      "source_add_offset": -45.700001,
+      "source_valid_dn": [
+        0,
+        16381
+      ],
+      "toa_solar_irradiance_w_m2_um": 1960.9449,
+      "output_quantity": "top-of-atmosphere reflectance",
+      "output_unit": "1",
+      "valid_pixel_count": 9152
+    },
+    "VN05": {
+      "band": "VN05",
+      "center_wavelength_nm": 530.0,
+      "spatial_resolution_m": 250.0,
+      "source_unit": "W/m^2/um/sr",
+      "source_scale_factor": 0.026297159,
+      "source_add_offset": -35.900002,
+      "source_valid_dn": [
+        0,
+        16381
+      ],
+      "toa_solar_irradiance_w_m2_um": 1912.0245,
+      "output_quantity": "top-of-atmosphere reflectance",
+      "output_unit": "1",
+      "valid_pixel_count": 9152
+    },
+    "VN08": {
+      "band": "VN08",
+      "center_wavelength_nm": 673.5,
+      "spatial_resolution_m": 250.0,
+      "source_unit": "W/m^2/um/sr",
+      "source_scale_factor": 0.01560249,
+      "source_add_offset": -21.299999,
+      "source_valid_dn": [
+        0,
+        16381
+      ],
+      "toa_solar_irradiance_w_m2_um": 1551.8799,
+      "output_quantity": "top-of-atmosphere reflectance",
+      "output_unit": "1",
+      "valid_pixel_count": 9152
+    },
+    "VN11": {
+      "band": "VN11",
+      "center_wavelength_nm": 868.5,
+      "spatial_resolution_m": 250.0,
+      "source_unit": "W/m^2/um/sr",
+      "source_scale_factor": 0.02234159,
+      "source_add_offset": -30.5,
+      "source_valid_dn": [
+        0,
+        16381
+      ],
+      "toa_solar_irradiance_w_m2_um": 988.09174,
+      "output_quantity": "top-of-atmosphere reflectance",
+      "output_unit": "1",
+      "valid_pixel_count": 9152
+    }
+  },
+  "processing": {
+    "earth_sun_distance_au": 0.9837204614302039,
+    "radiance_to_toa_reflectance": "rho = pi * L * d^2 / (E0 * cos(solar_zenith))",
+    "rgb_band_assignment": "R=VN08, G=VN05, B=VN03",
+    "rgb_stretch": {
+      "red": {
+        "source_band": "VN08",
+        "lower_percentile": 2.0,
+        "upper_percentile": 98.0,
+        "low_reflectance": 0.03530839264392853,
+        "high_reflectance": 0.11570675194263456
+      },
+      "green": {
+        "source_band": "VN05",
+        "lower_percentile": 2.0,
+        "upper_percentile": 98.0,
+        "low_reflectance": 0.08298866361379624,
+        "high_reflectance": 0.1310497009754181
+      },
+      "blue": {
+        "source_band": "VN03",
+        "lower_percentile": 2.0,
+        "upper_percentile": 98.0,
+        "low_reflectance": 0.1272335806488991,
+        "high_reflectance": 0.16051002800464628
+      }
+    },
+    "ndvi": "(VN11_TOA_reflectance - VN08_TOA_reflectance) / (VN11_TOA_reflectance + VN08_TOA_reflectance)",
+    "quality_mask": "all four bands valid AND solar geometry valid AND QA bit 0 channel integrity = 1",
+    "cloud_mask": "not available in this Level-1B sample workflow",
+    "water_reference": "land percentage <= 50"
+  },
+  "sources": [
+    {
+      "key": "VN03",
+      "role": "blue TOA radiance (443 nm)",
+      "filename": "GC1SG1_201812190129005300_1BMG_VNRDQ_1001_Lt_VN03_11.nc",
+      "url": "https://www.eorc.jaxa.jp/JASMES/docs/sample_v2/L1B/VNR/GC1SG1_201812190129005300_1BMG_VNRDQ_1001_Lt_VN03_11.nc",
+      "bytes": 17868535,
+      "sha256": "14d3badefc9227a303552e5a6ddb3d84bceb25684197ecc72cf1b447dcdbf6ce"
+    },
+    {
+      "key": "VN05",
+      "role": "green TOA radiance (530 nm)",
+      "filename": "GC1SG1_201812190129005300_1BMG_VNRDQ_1001_Lt_VN05_11.nc",
+      "url": "https://www.eorc.jaxa.jp/JASMES/docs/sample_v2/L1B/VNR/GC1SG1_201812190129005300_1BMG_VNRDQ_1001_Lt_VN05_11.nc",
+      "bytes": 18584732,
+      "sha256": "037f3b432cdfaa97ba0d1c7a74830f4c61c889d187e42ee97cfb1c30bd684cb9"
+    },
+    {
+      "key": "VN08",
+      "role": "red TOA radiance (673.5 nm)",
+      "filename": "GC1SG1_201812190129005300_1BMG_VNRDQ_1001_Lt_VN08_11.nc",
+      "url": "https://www.eorc.jaxa.jp/JASMES/docs/sample_v2/L1B/VNR/GC1SG1_201812190129005300_1BMG_VNRDQ_1001_Lt_VN08_11.nc",
+      "bytes": 19401590,
+      "sha256": "6785b5dd8410e76eaaf70dc65ad4cb0191fe72518b261d2a92764593544764b6"
+    },
+    {
+      "key": "VN11",
+      "role": "near-infrared TOA radiance (868.5 nm)",
+      "filename": "GC1SG1_201812190129005300_1BMG_VNRDQ_1001_Lt_VN11_11.nc",
+      "url": "https://www.eorc.jaxa.jp/JASMES/docs/sample_v2/L1B/VNR/GC1SG1_201812190129005300_1BMG_VNRDQ_1001_Lt_VN11_11.nc",
+      "bytes": 17794154,
+      "sha256": "c0b3e44897a62954798ac27719dec651a5259fab5209876dc5ccdcabc35d1fd1"
+    },
+    {
+      "key": "GEOT",
+      "role": "observation geometry and quality flags",
+      "filename": "GC1SG1_201812190129005300_1BMG_VNRDQ_1001_GEOT_11.nc",
+      "url": "https://www.eorc.jaxa.jp/JASMES/docs/sample_v2/L1B/VNR/GC1SG1_201812190129005300_1BMG_VNRDQ_1001_GEOT_11.nc",
+      "bytes": 9441290,
+      "sha256": "270362ccf9928b5f8d1b48841c7cab58fb33c27045c4b068806a2e7d26b0dc44"
+    }
+  ],
+  "documentation": {
+    "sample_specification": "https://www.eorc.jaxa.jp/JASMES/docs/about_sglinrt_j.html",
+    "jasmes_user_guide": "https://www.eorc.jaxa.jp/JASMES/userguide/guide_sglinrt_j.html",
+    "jaxa_earth_api": "https://data.earth.jaxa.jp/api/python/v0.1.6/api-reference/",
+    "jaxa_data_policy": "https://earth.jaxa.jp/en/data/policy/"
+  },
+  "software": {
+    "python": "3.12.13",
+    "numpy": "2.5.1",
+    "rasterio": "1.5.0",
+    "requests": "2.34.2",
+    "pillow": "12.3.0",
+    "jaxa-earth": "0.1.6"
+  },
+  "limitations": [
+    "NDVI is derived from TOA reflectance without atmospheric correction.",
+    "The integrity mask is not a cloud mask.",
+    "At 250 m nominal resolution, individual aircraft are below the resolvable scale."
+  ]
+}

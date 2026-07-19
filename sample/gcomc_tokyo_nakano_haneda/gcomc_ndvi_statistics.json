@@ -1,0 +1,18 @@
+{
+  "dataset_id": "gcomc-sgli-l1b-toa-ndvi-tokyo-20181219",
+  "formula": "(VN11 - VN08) / (VN11 + VN08)",
+  "input_quantity": "top-of-atmosphere reflectance",
+  "statistics": {
+    "count": 9152,
+    "mean": 0.0795645559947039,
+    "standard_deviation": 0.13528951733704936,
+    "minimum": -0.46094924211502075,
+    "percentile_25": 0.04250740259885788,
+    "median": 0.08495401218533516,
+    "percentile_75": 0.13524218276143074,
+    "maximum": 0.5332375168800354
+  },
+  "water_pixel_count_reference": 890,
+  "non_water_pixel_count_reference": 8262,
+  "valid_fraction": 1.0
+}

@@ -1,0 +1,8 @@
+# 公開前に新規Colabで動作確認し、検証済みバージョンへ固定してください。
+jaxa-earth>=0.1.6,<0.2
+matplotlib>=3.8,<4
+numpy>=1.26,<3
+pandas>=2.2,<3
+pillow>=10,<13
+rasterio>=1.3,<2
+requests>=2.31,<3
